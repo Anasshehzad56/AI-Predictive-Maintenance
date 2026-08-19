@@ -476,4 +476,17 @@ The project currently includes:
 - Input validation
 - Error handling
 - Project documentation
+- ## Application Screenshots
+
+### Single Machine Prediction
+
+![Single Machine Prediction](assets/screenshots/single_machine_prediction_result.png)
+
+### Machine Health Analysis
+
+![Machine Health Analysis](assets/screenshots/machine_health_analysis.png)
+
+### Risk & Anomaly Detection
+
+![Risk and Anomaly Detection](assets/screenshots/risk_and_anomaly_detection.png)
 
